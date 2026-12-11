@@ -7,3 +7,8 @@ fnpack.exe
 
 # 系统文件
 .DS_Store
+
+# 证书
+developer.crt
+developer.key
+developer.csr
