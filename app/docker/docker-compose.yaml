@@ -10,9 +10,9 @@ services:
     ports:
       - "${wizard_port}:5678"
     volumes:
-      - /var/apps/arcadia/shares/arcadia/config:/arcadia/config
-      - /var/apps/arcadia/shares/arcadia/log:/arcadia/log
-      - /var/apps/arcadia/shares/arcadia/scripts:/arcadia/scripts
-      - /var/apps/arcadia/shares/arcadia/repo:/arcadia/repo
-      - /var/apps/arcadia/shares/arcadia/raw:/arcadia/raw
-      - /var/apps/arcadia/shares/arcadia/tgbot:/arcadia/tgbot
+      - /var/apps/arcadia/shares/config:/arcadia/config
+      - /var/apps/arcadia/shares/log:/arcadia/log
+      - /var/apps/arcadia/shares/scripts:/arcadia/scripts
+      - /var/apps/arcadia/shares/repo:/arcadia/repo
+      - /var/apps/arcadia/shares/raw:/arcadia/raw
+      - /var/apps/arcadia/shares/tgbot:/arcadia/tgbot

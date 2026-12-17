@@ -1,5 +1,5 @@
 appname=arcadia
-version=1.3.0
+version=1.3.1
 display_name=Arcadia
 desc=一站式代码自动化运维平台：写脚本、跑定时任务、服务托管、消息聚合、AI Agent 运行基座，一个面板搞定全流程。
 changelog=详见官网 https://arcadia.cool/docs/changelog
