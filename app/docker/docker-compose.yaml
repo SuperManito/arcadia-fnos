@@ -7,8 +7,10 @@ services:
     tty: true
     cap_add:
       - SYS_PTRACE
+    network_mode: bridge
     ports:
-      - "${wizard_port}:5678"
+      - "0.0.0.0:${wizard_port}:5678"
+      - "${wizard_ipv6_bind:-[::1]}:${wizard_port}:5678"
     volumes:
       - /var/apps/arcadia/shares/config:/arcadia/config
       - /var/apps/arcadia/shares/log:/arcadia/log

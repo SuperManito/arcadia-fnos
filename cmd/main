@@ -3,7 +3,7 @@
 CONTAINER_NAME="arcadia"
 
 is_running () {
-    docker inspect "$CONTAINER_NAME" 2>/dev/null | grep -q '"Status": "running"'
+    docker inspect -f '{{.State.Running}}' "$CONTAINER_NAME" 2>/dev/null | grep -q true
 }
 
 case $1 in
