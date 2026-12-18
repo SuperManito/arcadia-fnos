@@ -5,7 +5,7 @@
       {
         "type": "text",
         "field": "wizard_port",
-        "label": "Web 访问端口",
+        "label": "访问端口",
         "initValue": "5678",
         "rules": [
           {
@@ -25,7 +25,7 @@
         "initValue": "[::1]",
         "options": [
           {
-            "label": "关闭（默认）",
+            "label": "关闭（禁止 IPv6 访问）",
             "value": "[::1]"
           },
           {
@@ -33,10 +33,6 @@
             "value": "[::]"
           }
         ]
-      },
-      {
-        "type": "tips",
-        "helpText": "开启后面板会监听 IPv6 地址，公网 IPv6 环境下可能被外网直接访问，请确认已配置防火墙或仅在可信网络使用。"
       }
     ]
   }

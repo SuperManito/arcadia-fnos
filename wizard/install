@@ -4,12 +4,12 @@
     "items": [
       {
         "type": "tips",
-        "helpText": "Arcadia 默认 Web 端口为 5678，如与已有服务冲突请修改。若镜像拉取失败，请在系统 Docker 应用的「镜像仓库 → 仓库设置」中添加并启用加速仓库。"
+        "helpText": "初始登录用户名 useradmin、密码 passwd，首次登录后请根据引导信息及时修改。"
       },
       {
         "type": "text",
         "field": "wizard_port",
-        "label": "Web 访问端口",
+        "label": "访问端口",
         "initValue": "5678",
         "rules": [
           {
@@ -23,13 +23,41 @@
         ]
       },
       {
+        "type": "select",
+        "field": "wizard_docker_mirror",
+        "label": "镜像加速",
+        "initValue": "docker.io/",
+        "options": [
+          {
+            "label": "无（跟随系统设置）",
+            "value": "docker.io/"
+          },
+          {
+            "label": "阿里云官方镜像（中国大陆加速）",
+            "value": "registry.cn-hangzhou.aliyuncs.com/"
+          },
+          {
+            "label": "DaoCloud 道客",
+            "value": "docker.m.daocloud.io/"
+          },
+          {
+            "label": "毫秒镜像",
+            "value": "docker.1ms.run/"
+          }
+        ]
+      },
+      {
+        "type": "tips",
+        "helpText": "默认使用系统 Docker 镜像加速设置，如拉取缓慢可切换其他镜像源。"
+      },
+      {
         "type": "radio",
         "field": "wizard_ipv6_bind",
         "label": "IPv6 访问",
         "initValue": "[::1]",
         "options": [
           {
-            "label": "关闭（默认）",
+            "label": "关闭（禁止 IPv6 访问）",
             "value": "[::1]"
           },
           {
@@ -40,11 +68,7 @@
       },
       {
         "type": "tips",
-        "helpText": "开启后面板会监听 IPv6 地址，公网 IPv6 环境下可能被外网直接访问，请确认已配置防火墙或仅在可信网络使用。"
-      },
-      {
-        "type": "tips",
-        "helpText": "初始登录用户名 useradmin、密码 passwd，首次登录后请按页面引导及时修改。"
+        "helpText": "开启后该服务可通过公网 IPv6 直接访问，存在安全风险。"
       }
     ]
   }
