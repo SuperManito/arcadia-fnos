@@ -23,34 +23,6 @@
         ]
       },
       {
-        "type": "select",
-        "field": "wizard_docker_mirror",
-        "label": "镜像加速",
-        "initValue": "docker.io/",
-        "options": [
-          {
-            "label": "无（跟随系统设置）",
-            "value": "docker.io/"
-          },
-          {
-            "label": "阿里云官方镜像（中国大陆加速）",
-            "value": "registry.cn-hangzhou.aliyuncs.com/"
-          },
-          {
-            "label": "DaoCloud 道客",
-            "value": "docker.m.daocloud.io/"
-          },
-          {
-            "label": "毫秒镜像",
-            "value": "docker.1ms.run/"
-          }
-        ]
-      },
-      {
-        "type": "tips",
-        "helpText": "默认使用系统 Docker 镜像加速设置，如拉取缓慢可切换其他镜像源。"
-      },
-      {
         "type": "radio",
         "field": "wizard_ipv6_bind",
         "label": "IPv6 访问",
