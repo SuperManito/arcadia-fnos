@@ -4,6 +4,7 @@ display_name=Arcadia
 desc=一站式代码自动化运维平台：写脚本、跑定时任务、服务托管、消息聚合、AI Agent 运行基座，一个面板搞定全流程。
 changelog=修复更新应用后数据丢失的问题，详见官网博客 https://arcadia.cool/blog
 platform=all
+os_min_version=1.2.1200
 source=thirdparty
 maintainer=SuperManito
 maintainer_url=https://arcadia.cool
